@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\C sharp\\BigCleanArchitec\\BackendApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9EBE01AA-B3F0-4F1A-B841-6DD7347DAD55}|Infrastructure\\Infrastructure.csproj|d:\\c sharp\\bigcleanarchitec\\backendapp\\infrastructure\\persistance\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9EBE01AA-B3F0-4F1A-B841-6DD7347DAD55}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\persistance\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A99346D3-6727-4777-ADE5-514DDDEE2F71}|Domain\\Domain.csproj|d:\\c sharp\\bigcleanarchitec\\backendapp\\domain\\product\\repositories\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A99346D3-6727-4777-ADE5-514DDDEE2F71}|Domain\\Domain.csproj|solutionrelative:domain\\product\\repositories\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "D:\\C sharp\\BigCleanArchitec\\BackendApp\\Infrastructure\\Persistance\\Repositories\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Persistance\\Repositories\\ProductRepository.cs",
+              "ToolTip": "D:\\C sharp\\BigCleanArchitec\\BackendApp\\Infrastructure\\Persistance\\Repositories\\ProductRepository.cs",
+              "RelativeToolTip": "Infrastructure\\Persistance\\Repositories\\ProductRepository.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAcwDkAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T14:08:06.908Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "D:\\C sharp\\BigCleanArchitec\\BackendApp\\Domain\\Product\\Repositories\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "Domain\\Product\\Repositories\\IProductRepository.cs",
+              "ToolTip": "D:\\C sharp\\BigCleanArchitec\\BackendApp\\Domain\\Product\\Repositories\\IProductRepository.cs",
+              "RelativeToolTip": "Domain\\Product\\Repositories\\IProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T14:07:17.524Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
